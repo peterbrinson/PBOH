@@ -137,4 +137,4 @@ Further reading: [[Reading - Emissary's Guide to Worlding (Cheng)|Emissary's Gui
 
 > [!info] PBOH turns your Bounded World into a build plan — a recommended order for making it in a game engine.
 
-[[Development/Tutorials - LLM|Get started using PBOH]] with your preferred LLM.  
+[[Tutorials - LLM|Get started using PBOH]] with your preferred LLM.  
