@@ -239,7 +239,7 @@ PBOH's single source of truth for **where each corpus page lives** and **which t
 - **UE Tutorial 103 - Scoring and UI** `corpus/Development/Tutorials - Unreal/100 - Discovery and Encounter/UE Tutorial 103 - Scoring and UI.md` — Continuing from: UE Tutorial 102 - Collectables and Restart|Tutorial 102: Collectables and Restart
 - **UE Tutorial 104 - Haunted House Triggers and Events** `corpus/Development/Tutorials - Unreal/100 - Discovery and Encounter/UE Tutorial 104 - Haunted House Triggers and Events.md` — Previous: UE Tutorial 103 - Scoring and UI|Tutorial 103: Scoring and UI
 - **index** `corpus/Development/Tutorials - Unreal/200 - The Player Character/index.md` — Building the basic vocabulary of character — pawn possession and animation.
-- **UE Tutorial 201 - Pawn Possession (WIP)** `corpus/Development/Tutorials - Unreal/200 - The Player Character/UE Tutorial 201 - Pawn Possession (WIP).md` — - A game where the player can switch between multiple characters at the press of a key
+- **UE Tutorial 201 - Pawn Possession** `corpus/Development/Tutorials - Unreal/200 - The Player Character/UE Tutorial 201 - Pawn Possession.md` — - A game where the player can switch between multiple characters at the press of a key
 - **UE Tutorial 202 - MetaHuman Animations** `corpus/Development/Tutorials - Unreal/200 - The Player Character/UE Tutorial 202 - MetaHuman Animations.md` — - A photorealistic MetaHuman as your playable character, moving with proper animations
 - **index** `corpus/Development/Tutorials - Unreal/300 - Environment Systems/index.md` — The natural world — landscape, water, and foliage.
 - **UE Tutorial 301 - Landscapes, Gaea and Automaterial** `corpus/Development/Tutorials - Unreal/300 - Environment Systems/UE Tutorial 301 - Landscapes, Gaea and Automaterial.md` — You will make a landscape in the program, Gaea, to import into Unreal.
@@ -257,7 +257,7 @@ PBOH's single source of truth for **where each corpus page lives** and **which t
 - **UE Tutorial 822 - Pick Up, Place, and Unlock (WIP)** `corpus/Development/Tutorials - Unreal/800 - Interactive Systems/UE Tutorial 822 - Pick Up, Place, and Unlock (WIP).md` — Now that we have learned how to build a basic interactable, let's see if we can build a more complex puzzle using it. Hopefully, it can be…
 - **index** `corpus/Development/Tutorials - Unreal/900 - Release/index.md` — Delivering the playable game and capturing to video.
 - **UE Tutorial 901 - Recording with OBS** `corpus/Development/Tutorials - Unreal/900 - Release/UE Tutorial 901 - Recording with OBS.md` — Learning Objectives:
-- **Tutorials - Unreal** `corpus/Development/Tutorials - Unreal/index.md` — The player explores a responsive world. The essential encounters — triggers, doors, scoring, and UI.
+- **index** `corpus/Development/Tutorials - Unreal/index.md` — The player explores a responsive world. The essential encounters — triggers, doors, scoring, and UI.
 - **UE Editor Navigation** `corpus/Development/Tutorials - Unreal/UE Editor Navigation.md` — - Right-click + drag — Look around (free look)
 - **Unreal Engine** `corpus/Development/Tutorials - Unreal/Unreal Engine.md` — Unreal Engine is a real-time 3D creation platform developed by Epic Games. It is one of the two dominant game engines in the industry,…
 - **a_ai-learn-plan** `corpus/Development/Wiki - Unreal/_meta/a_ai-learn-plan.md` — Goal: learn contemporary AI approaches well enough to teach them. Each step builds toward understanding the full stack, not just using…
@@ -351,7 +351,7 @@ PBOH's single source of truth for **where each corpus page lives** and **which t
 | 102 | Collectables and Restart | `corpus/Development/Tutorials - Unreal/100 - Discovery and Encounter/UE Tutorial 102 - Collectables and Restart.md` |
 | 103 | Scoring and UI | `corpus/Development/Tutorials - Unreal/100 - Discovery and Encounter/UE Tutorial 103 - Scoring and UI.md` |
 | 104 | Haunted House Triggers and Events | `corpus/Development/Tutorials - Unreal/100 - Discovery and Encounter/UE Tutorial 104 - Haunted House Triggers and Events.md` |
-| 201 | Pawn Possession (WIP) | `corpus/Development/Tutorials - Unreal/200 - The Player Character/UE Tutorial 201 - Pawn Possession (WIP).md` |
+| 201 | Pawn Possession | `corpus/Development/Tutorials - Unreal/200 - The Player Character/UE Tutorial 201 - Pawn Possession.md` |
 | 202 | MetaHuman Animations | `corpus/Development/Tutorials - Unreal/200 - The Player Character/UE Tutorial 202 - MetaHuman Animations.md` |
 | 301 | Landscapes, Gaea and Automaterial | `corpus/Development/Tutorials - Unreal/300 - Environment Systems/UE Tutorial 301 - Landscapes, Gaea and Automaterial.md` |
 | 302 | Water | `corpus/Development/Tutorials - Unreal/300 - Environment Systems/UE Tutorial 302 - Water.md` |
